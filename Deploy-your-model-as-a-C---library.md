@@ -1,0 +1,1 @@
+https://docs.edgeimpulse.com/docs/deploy-your-model-as-a-c-library
